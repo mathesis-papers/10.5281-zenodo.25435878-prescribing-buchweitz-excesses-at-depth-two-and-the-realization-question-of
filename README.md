@@ -5,13 +5,15 @@
 We answer Question 4.3 of Eliahou, García-García, Marín-Aragón and Vigneron-Tenorio (arXiv:2011.09187v2, §4, p. 12) affirmatively by counting overlapping intervals of sums to realize every finite Buchweitz set at depth two. In fact, we prescribe the exact integer excesses at orders 2 through N, with a strictly decreasing negative tail. Every target in [2,N] occurs with conductor at most 170N² and at every conductor at least 178N².
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25435879](https://doi.org/10.5281/zenodo.25435879)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25435878](https://doi.org/10.5281/zenodo.25435878)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [eliahou-et-al-buchweitz-universal-realization](https://mathesis-omega-research.apps.chrono-ai.fun/papers/eliahou-et-al-buchweitz-universal-realization?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/eliahou-et-al-buchweitz-universal-realization?version=1
+Haobo Ma, Wenlin Zhang (2026). Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.. Mathesis, version 1. https://doi.org/10.5281/zenodo.25435879
 
 ## Statement progress
 
