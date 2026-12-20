@@ -1,21 +1,29 @@
-# Mathesis paper template
+# Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.
 
-One repository for one exact Mathesis paper version. This template has no selected paper or public books. The pinned upstream examples remain in `books/` for local reference and are hidden from every publication command.
+**Authors:** Haobo Ma, Wenlin Zhang
 
-Authors can start from the [Mathesis LaTeX manuscript template](docs/layer-mathesis/MANUSCRIPT.md) for papers and short notes. Our own short notes use it as their default reference; sections and length follow the mathematical argument.
+We answer Question 4.3 of Eliahou, García-García, Marín-Aragón and Vigneron-Tenorio (arXiv:2011.09187v2, §4, p. 12) affirmatively by counting overlapping intervals of sums to realize every finite Buchweitz set at depth two. In fact, we prescribe the exact integer excesses at orders 2 through N, with a strictly decreasing negative tail. Every target in [2,N] occurs with conductor at most 170N² and at every conductor at least 178N².
 
-Start an executable Lean workspace with pinned Mathlib and trusted proof CI:
+- PDF: [frozen public file](paper.pdf)
+- License: CC-BY-4.0
+- Version: 1
+- Mathesis record: [eliahou-et-al-buchweitz-universal-realization](https://mathesis-omega-research.apps.chrono-ai.fun/papers/eliahou-et-al-buchweitz-universal-realization?version=1)
 
-```sh
-bash docs/layer-mathesis/mathesis harness-setup --repository OWNER/PAPER --branch main
-```
+## How to cite
 
-[Runnable harness, exact source admission and tests](docs/layer-mathesis/HARNESS.md) ·
-[Contribute a proof with your editor or AI · 提交证明](docs/layer-mathesis/CONTRIBUTE.md).
-One main theorem is optional; a paper may have multiple targets. Trureturing is
-an optional pinned profile. The included Lean demo is a non-credit engineering
-test, separate from the research registry.
+Haobo Ma, Wenlin Zhang (2026). Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/eliahou-et-al-buchweitz-universal-realization?version=1
 
-The upstream books template supplies the machinery; the Mathesis layer supplies the publisher adapter and the [enforced four-zone layout](docs/layer-mathesis/LAYOUT.md).
+## Statement progress
 
-Use [the publisher pipeline](docs/layer-mathesis/PIPELINE.md) to import a public projection with `bash docs/layer-mathesis/mathesis fill`. It creates the paper record, one bilingual content skeleton and a generated paper README. Upgrade with `tbook template update`; keep preparation run records outside the repository.
+| Statement | Formalization status | Source | Verification basis |
+|---|---|---|---|
+| Theorem (s1) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean) | No public receipt |
+| Corollary (s2) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean) | No public receipt |
+| Lemma (s3) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean) | No public receipt |
+| Corollary (s4) | preparing | [Lean source](https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean) | No public receipt |
+
+## Prove a result from this paper
+
+For a ready paper-owned target, read its statement, mathematical value and source in `lean/targets.json`, then the exact proposition in `lean/targets/TARGET_ID/Target.lean`. In GitHub's browser editor, edit `lean/proofs/TARGET_ID/Solution.lean` and optional helpers under `lean/proofs/TARGET_ID/Modules/`, then open one target per pull request. Read the **Mathesis paper proof** check on that revision. This route needs no local Rust or Lean build, NyxID API token or shared-request registration. See [CONTRIBUTING.md](CONTRIBUTING.md) for the proof declaration, optional local setup and other contribution routes.
+
+Mathesis aggregates paper targets and existing shared requests in one task pool and leaderboard, preserving original proof evidence and existing credit eligibility. Original paper authors and proof contributors remain separate; `formalization/nodes.json` retains the projected statement evidence and attribution. If this repository has no ready paper-owned target, follow the target's linked action in the Mathesis task pool.

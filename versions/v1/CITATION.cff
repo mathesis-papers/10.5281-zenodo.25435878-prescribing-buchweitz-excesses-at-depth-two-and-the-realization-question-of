@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al."
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/eliahou-et-al-buchweitz-universal-realization?version=1"
+license: "CC-BY-4.0"

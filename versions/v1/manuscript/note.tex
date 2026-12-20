@@ -1,0 +1,272 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Numerical semigroups; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Prescribing Buchweitz excesses at depth two\\
+and the realization question of Eliahou et al.}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We answer Question 4.3 of Eliahou, Garc\'ia-Garc\'ia, Mar\'in-Arag\'on and
+Vigneron-Tenorio \cite[\S4, p.~12]{E} (arXiv:2011.09187v2) affirmatively
+by counting overlapping intervals of sums to realize every finite Buchweitz
+set at depth two. In fact, we prescribe the exact integer excesses at orders
+$2$ through $N$, with a strictly decreasing negative tail.
+Every target in $[2,N]$ occurs with conductor at most $170N^2$
+and at every conductor at least $178N^2$.
+\end{abstract}
+
+\section{From supports to values}
+Which orders can violate the Buchweitz inequality for a single gapset?
+We show that the orders can form any finite set, even if we specify the
+size of each violation and the slack at all intervening orders.
+
+Write $\mathbb N=\{0,1,\ldots\}$ and use inclusive integer intervals.
+For a finite $A\subseteq\mathbb Z$ let $nA$ consist of sums of exactly $n$
+elements of $A$ with repetitions allowed. As in \cite[Definition~1.1 and
+Notation~1.2]{E}, write
+\[
+ \beta_A(n)=|nA|-(2n-1)(|A|-1)\quad(n\ge1),\qquad
+ B(A)=\{n\ge2:\beta_A(n)>0\}.
+\]
+A numerical semigroup $S$ is an additive submonoid of $\mathbb N$ with
+finite complement $G$, its gapset. Its multiplicity $m$ is its least
+positive element, its conductor $c$ is the least integer with
+$[c,\infty)\subseteq S$, and its depth is $\lceil c/m\rceil$.
+Its Buchweitz set is $B(G)$.
+
+\begin{theorem}\label{thm}
+Fix $N\ge2$ and integers $v_1=1,v_2,\ldots,v_N$. Put
+$u_n=v_n-v_{n-1}$ for $2\le n\le N$ and
+$M=\max(1,|u_2|,\ldots,|u_N|)$.
+There is a depth-two numerical semigroup with $c\le170MN^2$ such that
+\[
+ \beta_G(n)=v_n\quad(1\le n\le N),\qquad
+ \beta_G(n)<\min\{0,\beta_G(n-1)\}\quad(n>N).
+\]
+The same conditions on the depth and excess hold for every prescribed
+integer conductor $c\ge178MN^2$.
+\end{theorem}
+
+\begin{corollary}\label{support}
+For every $T\subseteq[2,N]$ there is a depth-two gapset $G$ with
+$B(G)=T$ and $c\le170N^2$. Such a gapset exists at every $c\ge178N^2$.
+\end{corollary}
+\begin{proof}
+Take $v_n=\mathbf1_{n\in T}$ for $2\le n\le N$. Then $M=1$, even
+for the empty target. The tail contributes no further orders.
+\end{proof}
+
+This answers both forms of Question~4.3 since $G$ itself is a finite subset
+of $\mathbb N$. Taking $T=[r,N]$ also answers the interval question after
+Proposition~3.6 in \cite[\S3.3, p.~8]{E} for every $7\le r\le N$.
+
+Fox, Kravitz and Zhang \cite[Theorem~1.2, p.~2]{F} prescribe a finite
+sequence $|nA|-|nB|$ by choosing two sets of integers. Here the comparison
+term is fixed by the size of the gapset itself. We use the reflection
+in the proof of \cite[Proposition~3.4]{E}. Below a cutoff we arrange
+intervals of sums so that moving one endpoint by a unit changes a count
+by one. The number of such moves at each level encodes a second difference
+of the prescribed sequence.
+
+\section{Reflection and the choice of residues}
+For integers $L,d\ge2$ and $0\in F\subseteq[0,L-2]$, put
+\[
+ D=2L+d-2,\qquad A=F\cup[L,D],\qquad G=(D+1)-A,\qquad
+ H(n)=|nF\cap[0,L-1]|.
+\]
+Reflection sends $[L,D]$ to $[1,L+d-1]$ and sends $F$ into
+$[L+d+1,D+1]$ with $D+1$ attained. Thus the complement of $G$ has
+$m=L+d$ and $c=2L+d$. It contains zero, and $m<c\le2m$ gives both
+closure under addition and depth two.
+
+Reflection about $n(D+1)/2$ gives $|nG|=|nA|$. Sums of $j$ interval
+elements padded with zeros fill $[jL,jD]$ for $1\le j\le n$. These
+cover $[L,nD]$ since $D\ge2L$. Hence $|nG|=H(n)+nD+1-L$.
+Using $|G|=|F|+L+d-1$ and writing $\Delta f(n)=f(n)-f(n-1)$ yields
+\begin{equation}\label{transfer}
+ \beta_G(1)=1,\qquad \Delta\beta_G(n)=\Delta H(n)-d-2(|F|-1)
+ \quad(n\ge2).
+\end{equation}
+
+Set $u_{N+1}=0$. For $1\le k<N$, put $i=N+1-k$ and define
+\[
+ q_k=3M+u_i-u_{i+1},\qquad M\le q_k\le5M .
+\]
+We shall use $5M$ sequences of residues, exactly $q_k$ of which decrease
+by one at step $k$. Choose integers
+\[
+ a_0=(38M+3)N+1,\quad a\ge a_0,\quad
+ 0\le s\le\min(a-a_0,2N-1),\quad e\in\{0,1\}.
+\]
+Take $L=2Na-s$ and $d=8MN-6M-3-e\ge6$. Partition $[0,a_0-2]$
+from left to right into one block of length $6N$, then $6M-1$ blocks
+of length $3N$, then $5M$ blocks of length $4N$. Indeed these lengths
+sum to $(38M+3)N$. Use the following points to form $F$.
+\begin{itemize}
+\item In the first block of residues take $0$ and $a+[0,3]$.
+\item For each block of length $3N$ with left endpoint $b$, take $Na+b$.
+In the first such block also take $Na+b+1$ if $e=1$.
+\item Number the blocks of length $4N$ by $h=1,\ldots,5M$.
+In block $h$ starting at $b_h$, put
+\[
+ r_{h,0}=b_h+N-1,\qquad
+ r_{h,k}=r_{h,k-1}-\mathbf1_{h\le q_k}\quad(1\le k<N).
+\]
+Take $(N+k)a+r_{h,k}$ for $0\le k<N$.
+\end{itemize}
+In each block of the last group the residues lie in $[b_h,b_h+N-1]$
+and the quotients are distinct. The other blocks have distinct residues
+at each fixed quotient. Thus
+\[
+ |F|=5MN+6M+4+e,\qquad
+ d+2(|F|-1)=18MN+6M+3+e=:C .
+\]
+The largest point is at most $(2N-1)a+a_0-2\le L-2$.
+
+\section{Counting the new sums}
+\begin{lemma}\label{count}
+With the choices above, $\Delta H(n)=C+u_n$ for $2\le n\le N$.
+For $n>N$ we have $\Delta H(n)\le6N-2$.
+\end{lemma}
+\begin{proof}
+A sum below $L$ uses at most one point from the last two groups since
+each is at least $Na$. Pad sums with zeros as necessary. Exactly $i$
+terms from $a+[0,3]$ give $ia+[0,3i]$, since every integer from $0$
+to $3i$ is a sum of $i$ digits in $[0,3]$.
+
+Write each sum as a quotient times $a$ plus a residue. Without a large
+point the possible quotients are $0\le i\le\min(n,2N-1)$, with
+$3i\le6N-3$. With one large point we can add at most $N-1$ small
+nonzero terms before the quotient reaches $2N$. The largest residue
+relative to the start of its block is at most $1+3(N-1)$ in a block
+of length $3N$, and $N-1+3(N-1)$ in a block of length $4N$.
+Thus there is no carry or overlap between blocks. Every row of quotient
+below $2N$ ends by $(2N-1)a+a_0-2<L$, and every higher row is excluded.
+
+For $2\le n\le N$ the first block gains $3n+1$ sums. Each block of
+length $3N$ gains a row of size $3(n-1)+1$, with one additional
+sum in the first such block if $e=1$ because its two intervals are
+offset by one.
+
+In block $h$ of length $4N$, fix quotient $N+j$, $0\le j<N$.
+At order $n$ the attainable residues form the union
+\[
+ \bigcup_{k=\max(0,j-n+1)}^j
+ [r_{h,k},r_{h,k}+3(j-k)] .
+\]
+As $k$ decreases, the left endpoint moves right by zero or one and
+the right endpoint grows by three or four. The intervals therefore
+overlap or are adjacent, starting with a singleton at $k=j$.
+Passing from order $n-1$ to $n$ adds a row segment exactly when
+$j\ge n-1$. Its new index $k=j-n+1$ extends the right endpoint by
+$3+\mathbf1_{h\le q_{k+1}}$. Summing first over $h$ and then over
+$j=n-1,\ldots,N-1$ gives a total gain
+\[
+ 15M(N-n+1)+\sum_{k=1}^{N-n+1}q_k
+ =18M(N-n+1)+u_n ,
+\]
+by telescoping to $u_{N+1}=0$. Adding all blocks gives
+\[
+ \Delta H(n)=3n+1+(6M-1)(3n-2)+e+18M(N-n+1)+u_n=C+u_n .
+\]
+Above order $N$ the last two groups are saturated. The first contributes
+at most $3(2N-1)+1$ new sums per step.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm}]
+Equation~\eqref{transfer} and Lemma~\ref{count} give the required
+differences through $N$, starting at $\beta_G(1)=1$. Thereafter each
+difference is at most $6N-2-C<0$. Since $v_N\le1+(N-1)M$,
+even $v_N+6N-2-C$ is negative.
+
+At $a=a_0$, $s=e=0$, the conductor is
+\[
+ c_0=4Na_0+8MN-6M-3\le164MN^2+12MN\le170MN^2 .
+\]
+For $a=a_0+t$ with $t\ge2N-1$ the conductor is $c_0+4Nt-2s-e$.
+Here $2s+e$ takes every value from $0$ to $4N-1$. Successive $t$
+therefore give consecutive blocks covering all integers from
+$c_0+4N(2N-2)+1\le178MN^2$ onwards.
+\end{proof}
+
+\newpage
+\section{Intervals and unimodality}
+\begin{corollary}
+Questions 4.1 and 4.2 of \cite[\S4, p.~12]{E} have negative answers
+even at depth two, at every conductor $c\ge2848$.
+\end{corollary}
+\begin{proof}
+Use $N=4$ and $(v_2,v_3,v_4)=(1,0,1)$. Then $B(G)=\{2,4\}$.
+The strict valley rules out any sequence weakly increasing up to a
+peak and weakly decreasing thereafter.
+\end{proof}
+For Question~4.2 a valley already follows from the formula in the
+proof of \cite[Proposition~3.7, p.~11]{E}. At $k=1$ the values at
+$2,3,9$ are $-2,-4,2$. Romman \cite[\S2]{R} gives both negative
+answers together with a gapset of conductor $72$ and excesses $1,0,1$
+at orders $2,3,4$. In the other direction, the finiteness of $B(G)$
+when $|G|\ge2$ is Theorem~3.3 of \cite{E}. See Pontes
+\cite[Remark~3.2.8 and Theorem~3.3.8]{P} for the correction to the
+asymptotic argument and a proof of finiteness.
+
+\paragraph{Formal and computational scope.}
+\begingroup\small\raggedright
+In \href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean}{\texttt{Realization.lean}},
+\texttt{exists\_gapset\_with\_buchweitz\_set} proves the support
+statement at depth two with arbitrarily large conductor.
+In \href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/GapsetTransfer.lean}{\texttt{GapsetTransfer.lean}},
+\texttt{reflectedSemigroup\_depth\_two} gives the depth and
+\texttt{beta\_reflectedGapset\_construction} gives the identity
+underlying \eqref{transfer}. The count in
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Fringe.lean}{\texttt{Fringe.lean}}
+(\texttt{card\_truncated\_fringe}) and its use in
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Profile.lean}{\texttt{Profile.lean}}
+(\texttt{fringe\_profile}, \texttt{finite\_target}) concern a different
+choice of separated residues with factorial scaling.
+The theorem \texttt{result} in
+\href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/BuchweitzGapsetRefutation.lean}{\texttt{BuchweitzGapsetRefutation.lean}}
+gives both negative answers using support $\{2,6\}$.
+The overlapping intervals, exact excesses and conductor estimates are
+proved above. The accompanying Python program counts sums for finite examples.\par
+\endgroup
+
+\begin{thebibliography}{9}
+\bibitem{E}
+S. Eliahou, J. I. Garc\'ia-Garc\'ia, D. Mar\'in-Arag\'on and A. Vigneron-Tenorio,
+\emph{The Buchweitz set of a numerical semigroup},
+\href{https://arxiv.org/abs/2011.09187v2}{arXiv:2011.09187v2} (2020).
+\href{https://doi.org/10.1007/s00574-022-00322-8}{Bull. Braz. Math. Soc. (N.S.) 54 (2023), article 4}.
+\bibitem{F}
+J. Fox, N. Kravitz and S. Zhang, \emph{Finer control on relative sizes of iterated sumsets},
+\href{https://arxiv.org/abs/2506.05691v1}{arXiv:2506.05691v1} (2025).
+\bibitem{P}
+L. A. V. de Pontes, \emph{O conjunto de Buchweitz de um semigrupo num\'erico},
+\href{https://repositorio.ufjf.br/jspui/handle/ufjf/17346}{master's dissertation, Universidade Federal de Juiz de Fora} (2024).
+\bibitem{R}
+A. Romman, \href{https://aliromman.com/math/buchweitz-gapset}{\emph{Solution to Questions 4.1 and 4.2 of Eliahou,
+Garc\'ia-Garc\'ia, Mar\'in-Arag\'on and Vigneron-Tenorio on Buchweitz sets}},
+27 November 2026. \href{https://doi.org/10.5281/zenodo.25175389}{doi:10.5281/zenodo.25175389}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

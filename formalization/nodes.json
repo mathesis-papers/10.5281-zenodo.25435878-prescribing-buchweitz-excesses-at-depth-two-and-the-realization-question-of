@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:eliahou-et-al-buchweitz-universal-realization:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean"
+      },
+      "lineage": "collected:eliahou-et-al-buchweitz-universal-realization:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "eliahou-et-al-buchweitz-universal-realization",
+      "scope": "in_scope",
+      "statement": "Fix $N\\ge2$ and integers $v_1=1,v_2,\\ldots,v_N$. Put\n$u_n=v_n-v_{n-1}$ for $2\\le n\\le N$ and\n$M=\\max(1,|u_2|,\\ldots,|u_N|)$.\nThere is a depth-two numerical semigroup with $c\\le170MN^2$ such that\n\\[\n \\beta_G(n)=v_n\\quad(1\\le n\\le N),\\qquad\n \\beta_G(n)<\\min\\{0,\\beta_G(n-1)\\}\\quad(n>N).\n\\]\nThe same conditions on the depth and excess hold for every prescribed\ninteger conductor $c\\ge178MN^2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.",
+      "toolchain": null,
+      "version": 1,
+      "work": "eliahou-et-al-buchweitz-universal-realization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:eliahou-et-al-buchweitz-universal-realization:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean"
+      },
+      "lineage": "collected:eliahou-et-al-buchweitz-universal-realization:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "eliahou-et-al-buchweitz-universal-realization",
+      "scope": "in_scope",
+      "statement": "For every $T\\subseteq[2,N]$ there is a depth-two gapset $G$ with\n$B(G)=T$ and $c\\le170N^2$. Such a gapset exists at every $c\\ge178N^2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.",
+      "toolchain": null,
+      "version": 1,
+      "work": "eliahou-et-al-buchweitz-universal-realization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:eliahou-et-al-buchweitz-universal-realization:1:s3",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean"
+      },
+      "lineage": "collected:eliahou-et-al-buchweitz-universal-realization:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "eliahou-et-al-buchweitz-universal-realization",
+      "scope": "in_scope",
+      "statement": "With the choices above, $\\Delta H(n)=C+u_n$ for $2\\le n\\le N$.\nFor $n>N$ we have $\\Delta H(n)\\le6N-2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.",
+      "toolchain": null,
+      "version": 1,
+      "work": "eliahou-et-al-buchweitz-universal-realization"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:eliahou-et-al-buchweitz-universal-realization:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Arith/NumericalSemigroups/Buchweitz/Realization.lean"
+      },
+      "lineage": "collected:eliahou-et-al-buchweitz-universal-realization:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "eliahou-et-al-buchweitz-universal-realization",
+      "scope": "in_scope",
+      "statement": "Questions 4.1 and 4.2 of \\cite[\\S4, p.~12]{E} have negative answers\neven at depth two, at every conductor $c\\ge2848$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Prescribing Buchweitz excesses at depth two and the realization question of Eliahou et al.",
+      "toolchain": null,
+      "version": 1,
+      "work": "eliahou-et-al-buchweitz-universal-realization"
+    }
+  ]
+}
